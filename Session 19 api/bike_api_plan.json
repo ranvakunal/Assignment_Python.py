@@ -1,0 +1,58 @@
+[
+  {
+    "name": "list_bikes",
+    "method": "GET",
+    "url": "https://api.bikes-example.in/v1/bikes?city=Surat&max_price=60000",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  },
+  {
+    "name": "get_one_bike",
+    "method": "GET",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  },
+  {
+    "name": "add_listing",
+    "method": "POST",
+    "url": "https://api.bikes-example.in/v1/bikes",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": {
+      "model": "Hero Splendor Plus",
+      "city": "Surat",
+      "price": 48000
+    }
+  },
+  {
+    "name": "change_price",
+    "method": "PUT",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": {
+      "price": 45000
+    }
+  },
+  {
+    "name": "delete_listing",
+    "method": "DELETE",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  }
+]

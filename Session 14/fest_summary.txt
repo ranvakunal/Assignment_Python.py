@@ -1,0 +1,3 @@
+Total Collection: 8800
+Registrations per Department: {'CSE': 3, 'Mech': 3, 'Civil': 3, 'EC': 3}
+Prepared by: Kunal Ranva

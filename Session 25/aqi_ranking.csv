@@ -1,0 +1,11 @@
+rank,city,avg_pm25,band
+1,Delhi,120.25,Very poor
+2,Kolkata,78.25,Moderate
+3,Ahmedabad,56.25,Satisfactory
+4,Mumbai,46.75,Satisfactory
+5,Vadodara,44.25,Satisfactory
+6,Surat,40.75,Satisfactory
+7,Rajkot,37.25,Satisfactory
+8,Pune,31.25,Satisfactory
+9,Chennai,28.25,Good
+10,Bengaluru,24.75,Good

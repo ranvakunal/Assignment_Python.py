@@ -1,0 +1,13 @@
+reg_id,name,department,ticket_type,amount
+FEST001,Aarav,CSE,Day,150
+FEST002,Diya,Mech,Day,150
+FEST003,Rohan,Civil,Pass,350
+FEST004,Ananya,EC,Day,150
+FEST005,Karan,CSE,Day,150
+FEST006,Priya,Mech,Pass,350
+FEST007,Siddharth,Civil,Day,150
+FEST008,Neha,EC,Day,150
+FEST009,Vikram,CSE,Pass,350
+FEST010,Pooja,Mech,Day,150
+FEST011,Harsh,Civil,Day,150
+FEST012,Kavita,EC,Pass,350

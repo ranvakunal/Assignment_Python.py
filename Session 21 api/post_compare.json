@@ -1,0 +1,44 @@
+{
+  "form_post": {
+    "args": {},
+    "headers": {
+      "Accept": "*/*",
+      "Accept-Encoding": "gzip, deflate, zstd",
+      "Content-Length": "39",
+      "Content-Type": "application/x-www-form-urlencoded",
+      "Host": "httpbin.org",
+      "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "POST",
+    "origin": "2409:40c1:550a:efdf:b104:15a1:db9:659f",
+    "url": "https://httpbin.org/post",
+    "data": "",
+    "files": {},
+    "form": {
+      "course": "data_science",
+      "student": "Kunal Ranva"
+    },
+    "json": null
+  },
+  "json_post": {
+    "args": {},
+    "headers": {
+      "Accept": "*/*",
+      "Accept-Encoding": "gzip, deflate, zstd",
+      "Content-Length": "52",
+      "Content-Type": "application/json",
+      "Host": "httpbin.org",
+      "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "POST",
+    "origin": "2409:40c1:550a:efdf:b104:15a1:db9:659f",
+    "url": "https://httpbin.org/post",
+    "data": "{\"student\": \"Kunal Ranva\", \"course\": \"data_science\"}",
+    "files": {},
+    "form": {},
+    "json": {
+      "course": "data_science",
+      "student": "Kunal Ranva"
+    }
+  }
+}

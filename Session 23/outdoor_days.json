@@ -1,0 +1,29 @@
+{
+  "Gandhinagar": {
+    "latitude": 23.21667,
+    "longitude": 72.68333,
+    "best_outdoor_day": {
+      "date": "2026-12-13",
+      "temp_max_c": 28.4,
+      "rain_mm": 0.0
+    }
+  },
+  "Anand": {
+    "latitude": 22.55251,
+    "longitude": 72.9552,
+    "best_outdoor_day": {
+      "date": "2026-12-13",
+      "temp_max_c": 28.3,
+      "rain_mm": 0.0
+    }
+  },
+  "Mehsana": {
+    "latitude": 23.59864,
+    "longitude": 72.38472,
+    "best_outdoor_day": {
+      "date": "2026-12-13",
+      "temp_max_c": 28.7,
+      "rain_mm": 0.0
+    }
+  }
+}

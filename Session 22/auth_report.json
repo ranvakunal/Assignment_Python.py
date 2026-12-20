@@ -1,0 +1,27 @@
+[
+  {
+    "call_name": "api_key_header",
+    "status": 200,
+    "result": "Authenticated/echoed successfully from https://httpbin.org/headers"
+  },
+  {
+    "call_name": "api_key_query",
+    "status": 200,
+    "result": "Authenticated/echoed successfully from https://httpbin.org/get"
+  },
+  {
+    "call_name": "bearer_token_valid",
+    "status": 200,
+    "result": "Authenticated/echoed successfully from https://httpbin.org/bearer"
+  },
+  {
+    "call_name": "basic_auth_valid",
+    "status": 200,
+    "result": "Authenticated/echoed successfully from https://httpbin.org/basic-auth/student/pass123"
+  },
+  {
+    "call_name": "bearer_token_missing",
+    "status": 401,
+    "result": "Unauthorized or rejected (401) at https://httpbin.org/bearer"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "reg_id": "FEST001",
+    "name": "Aarav",
+    "department": "CSE",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST002",
+    "name": "Diya",
+    "department": "Mech",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST003",
+    "name": "Rohan",
+    "department": "Civil",
+    "ticket_type": "Pass",
+    "amount": 1200
+  },
+  {
+    "reg_id": "FEST004",
+    "name": "Ananya",
+    "department": "EC",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST005",
+    "name": "Karan",
+    "department": "CSE",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST006",
+    "name": "Priya",
+    "department": "Mech",
+    "ticket_type": "Pass",
+    "amount": 1200
+  },
+  {
+    "reg_id": "FEST007",
+    "name": "Siddharth",
+    "department": "Civil",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST008",
+    "name": "Neha",
+    "department": "EC",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST009",
+    "name": "Vikram",
+    "department": "CSE",
+    "ticket_type": "Pass",
+    "amount": 1200
+  },
+  {
+    "reg_id": "FEST010",
+    "name": "Pooja",
+    "department": "Mech",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST011",
+    "name": "Harsh",
+    "department": "Civil",
+    "ticket_type": "Day",
+    "amount": 500
+  },
+  {
+    "reg_id": "FEST012",
+    "name": "Kavita",
+    "department": "EC",
+    "ticket_type": "Pass",
+    "amount": 1200
+  }
+]

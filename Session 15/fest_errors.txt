@@ -1,0 +1,3 @@
+F108: Invalid ticket_type: 'VIP'
+F109: Amount 350 does not match Day price (150)
+F110: Invalid non-integer amount: 'abc'

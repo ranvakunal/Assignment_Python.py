@@ -1,0 +1,11 @@
+reg_id,name,ticket_type,amount
+F101,Aarav,Day,150
+F102,Diya,Pass,350
+F103,Rohan,Day,150
+F104,Ananya,Pass,350
+F105,Karan,Day,150
+F106,Priya,Pass,350
+F107,Siddharth,Day,150
+F108,Neha,VIP,600
+F109,Vikram,Day,350
+F110,Pooja,Pass,abc
